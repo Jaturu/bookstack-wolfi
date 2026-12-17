@@ -31,9 +31,9 @@ vars:
   # The newest PHP that BookStack's own CI tests this release against.
   php: "8.6"
   # The PHP packages the apk is built with. The image gets the newest ones.
-  php-build: 8.6.0-r0
+  php-build: 8.6.1-r0
   # The commit the release tag points to. Change it together with image/VERSION.
-  commit: ff375a7a05f8699b97c7d0013b6148bf9a8453ad
+  commit: e3198608d9f6c797ab31fec8b3fa38821ed45f33
 
 environment:
   contents:
@@ -46,7 +46,7 @@ environment:
     packages:
       - busybox=1.38.0-r4
       - ca-certificates-bundle=20261118-r0
-      - composer=2.11.3-r0
+      - composer=2.11.4-r0
       - git=2.56.1-r4
       - php-${{vars.php}}=${{vars.php-build}}
       - php-${{vars.php}}-ctype=${{vars.php-build}}
