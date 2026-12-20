@@ -1,21 +1,27 @@
 # Security status
 
-No findings.
+No fixable High or Critical findings. 1 High or Critical finding(s) have no fix yet, and 1 lower-severity finding(s), recorded below.
 
-Release `v26.12-1`, published as `ghcr.io/jaturu/bookstack:v26.12-1` and `ghcr.io/jaturu/bookstack:latest`.
-Manifest list `sha256:73303d546de3bcf2f7a560c83bb22efa09ef264d9179ef2ce64d15d96da1c9fa`.
-Re-scanned 2026-12-15 05:24 UTC against a vulnerability database built 2026-12-14 06:33 UTC.
+Release `v26.12.1-1`, published as `ghcr.io/jaturu/bookstack:v26.12.1-1` and `ghcr.io/jaturu/bookstack:latest`.
+Manifest list `sha256:3411223d1cf1bdb85f54e9942dbf723738be548fd544de5ce17c02ca81ee9e26`.
+Re-scanned 2026-12-20 09:46 UTC against a vulnerability database built 2026-12-19 06:18 UTC.
 
 This page is regenerated on a schedule from the CycloneDX SBOM attached to the published image, so it reflects what the scanners know now rather than what they knew at build time. It is generated output and is not signed. The per-release pages under Releases are the build-time snapshots and do not change. Counts are of distinct vulnerabilities: one reported by both scanners, or on several platforms, is counted once, at the higher severity either scanner gives.
 
 ## linux-amd64
 
-Image digest: `sha256:a83a968de15bab4fc86b4ae5e656ef9489d77a41b43235f42116da70a8e9500f`
+Image digest: `sha256:1200002c4257f0071881e95b489a3778f29a99a58c03e91639049f9e9a685926`
 
-No findings.
+| CVE | Severity | Packages | Fixed in |
+|---|---|---|---|
+| CVE-2026-146837 | High | glibc-2.44 2.44-r38 | No fix available |
+| CVE-2026-145112 | Low | glibc-2.44 2.44-r38 | No fix available |
 
 ## linux-arm64
 
-Image digest: `sha256:5c51d74354846ff6f656aa1758ba4de57cb4849a2deca833ba4b971df0baa109`
+Image digest: `sha256:0d287cee1df852769a225a05101aad530c3f1d01e6777471d00fd9326d4964ca`
 
-No findings.
+| CVE | Severity | Packages | Fixed in |
+|---|---|---|---|
+| CVE-2026-146837 | High | glibc-2.44 2.44-r38 | No fix available |
+| CVE-2026-145112 | Low | glibc-2.44 2.44-r38 | No fix available |
