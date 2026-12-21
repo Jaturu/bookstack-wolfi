@@ -46,7 +46,7 @@ Releases are reproducible. Each one is rebuilt offline before it is published, a
 | `php:8.6-fpm` | 11 | 54 | 51 | 8 |
 | **`cgr.dev/chainguard/php:latest-fpm`** | **0** | **1** | **0** | **1** |
 
-Known vulnerabilities for linux/amd64 found by Grype on 2026-12-20. Each one counts once. The rows with a BookStack version are whole images including the application. The others are stock PHP images with no application in them. Re-scanned weekly and after every release. [Full findings](docs/security-status.md) from Grype and Trivy.
+Known vulnerabilities for linux/amd64 found by Grype on 2026-12-21. Each one counts once. The rows with a BookStack version are whole images including the application. The others are stock PHP images with no application in them. Re-scanned weekly and after every release. [Full findings](docs/security-status.md) from Grype and Trivy.
 <!-- security-table:end -->
 
 ## Run it with Docker Compose
