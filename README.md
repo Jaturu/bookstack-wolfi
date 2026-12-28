@@ -40,13 +40,13 @@ Releases are reproducible. Each one is rebuilt offline before it is published, a
 <!-- security-table:start -->
 | Image | Critical | High | Medium | Low |
 |---|---|---|---|---|
-| **`ghcr.io/jaturu/bookstack:v26.12.1-1`** | **0** | **1** | **0** | **1** |
+| **`ghcr.io/jaturu/bookstack:v26.12.1-1`** | **0** | **2** | **3** | **0** |
 | `ghcr.io/jaturu/bookstack:v26.09.3-2` | 10 | 30 | 38 | 4 |
-| `php:8.6-fpm-alpine` | 0 | 3 | 4 | 0 |
-| `php:8.6-fpm` | 11 | 54 | 51 | 8 |
-| **`cgr.dev/chainguard/php:latest-fpm`** | **0** | **1** | **0** | **1** |
+| `php:8.6-fpm-alpine` | 0 | 5 | 16 | 0 |
+| `php:8.6-fpm` | 11 | 64 | 82 | 8 |
+| **`cgr.dev/chainguard/php:latest-fpm`** | **0** | **2** | **3** | **0** |
 
-Known vulnerabilities for linux/amd64 found by Grype on 2026-12-21. Each one counts once. The rows with a BookStack version are whole images including the application. The others are stock PHP images with no application in them. Re-scanned weekly and after every release. [Full findings](docs/security-status.md) from Grype and Trivy.
+Known vulnerabilities for linux/amd64 found by Grype on 2026-12-28. Each one counts once. The rows with a BookStack version are whole images including the application. The others are stock PHP images with no application in them. Re-scanned weekly and after every release. [Full findings](docs/security-status.md) from Grype and Trivy.
 <!-- security-table:end -->
 
 ## Run it with Docker Compose
